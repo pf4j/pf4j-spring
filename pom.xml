@@ -45,7 +45,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <java.version>17</java.version>
 
-        <pf4j.version>3.13.0</pf4j.version>
+        <pf4j.version>3.15.1</pf4j.version>
         <!-- Spring Framework 7 requires Java 17+ and Jakarta EE 11 (jakarta.* namespace). -->
         <spring.version>7.0.9</spring.version>
         <jakarta.annotation.version>3.0.0</jakarta.annotation.version>

@@ -8,6 +8,9 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 #### Changed
 - Upgrade to Spring Framework 7.0.9 (Java 17 baseline, Jakarta EE 11)
+- Upgrade to PF4J 3.15.1. Since PF4J 3.15.0 every `org.pf4j.*` class is delegated to the
+  parent class loader, so the demo now supplies its own `PluginClassLoader`. Applications
+  whose plugins live outside the `org.pf4j` package are not impacted.
 - Manage the Spring versions through `spring-framework-bom`
 - Compile with `-parameters`, required since Spring Framework 6.1
 - The library now depends on `slf4j-api` only, the SLF4J binding is up to the application
