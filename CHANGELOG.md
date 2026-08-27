@@ -5,6 +5,9 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ### [Unreleased][unreleased]
 
 #### Fixed
+- Compile with `-proc:full`. Since JDK 23 javac no longer runs annotation processors found on
+  the classpath, so the PF4J processor stopped generating `META-INF/extensions.idx` and no
+  extension was discovered at runtime (see pf4j#614)
 
 #### Changed
 - Upgrade to Spring Framework 7.0.9 (Java 17 baseline, Jakarta EE 11)

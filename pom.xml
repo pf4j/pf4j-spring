@@ -95,6 +95,10 @@
                     <!-- Required since Spring Framework 6.1: parameter names are no longer
                          discovered from the local variable table, only from '-parameters'. -->
                     <parameters>true</parameters>
+                    <!-- Required since JDK 23: javac no longer runs annotation processors found
+                         on the classpath. Without this, the PF4J processor does not generate
+                         'META-INF/extensions.idx' and no extension is discovered at runtime. -->
+                    <proc>full</proc>
                 </configuration>
             </plugin>
 
