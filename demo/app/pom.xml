@@ -15,7 +15,6 @@
 
     <properties>
         <main.class>org.pf4j.demo.Boot</main.class>
-        <slf4j.version>1.7.5</slf4j.version>
     </properties>
 
     <build>
@@ -79,23 +78,18 @@
             <version>${project.version}</version>
         </dependency>
 
-        <!-- Logs -->
-        <dependency>
-            <groupId>log4j</groupId>
-            <artifactId>log4j</artifactId>
-            <version>1.2.16</version>
-        </dependency>
-
+        <!-- Logs: reload4j is the maintained drop-in replacement of log4j 1.2,
+             it keeps the existing log4j.properties configuration working -->
         <dependency>
             <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-log4j12</artifactId>
+            <artifactId>slf4j-reload4j</artifactId>
             <version>${slf4j.version}</version>
         </dependency>
 
         <dependency>
             <groupId>commons-lang</groupId>
             <artifactId>commons-lang</artifactId>
-            <version>2.4</version>
+            <version>2.6</version>
         </dependency>
     </dependencies>
 

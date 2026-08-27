@@ -28,7 +28,9 @@ public class SpringConfiguration {
 
     @Bean
     public SpringPluginManager pluginManager() {
-        return new SpringPluginManager();
+        // a plain 'new SpringPluginManager()' is enough unless the plugins are
+        // in the 'org.pf4j' package, which is the case for this demo
+        return new DemoSpringPluginManager();
     }
 
     @Bean
