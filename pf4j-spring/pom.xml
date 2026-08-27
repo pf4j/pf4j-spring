@@ -54,23 +54,21 @@
             <version>${pf4j.version}</version>
         </dependency>
 
-        <!-- Spring -->
+        <!-- Spring (versions are managed by spring-framework-bom in the parent pom) -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-core</artifactId>
-            <version>${spring.version}</version>
         </dependency>
 
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
-            <version>${spring.version}</version>
         </dependency>
 
         <dependency>
             <groupId>jakarta.annotation</groupId>
             <artifactId>jakarta.annotation-api</artifactId>
-            <version>3.0.0</version>
+            <version>${jakarta.annotation.version}</version>
         </dependency>
 
         <!-- Logs -->
