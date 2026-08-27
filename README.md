@@ -6,6 +6,14 @@ PF4J - Spring Framework integration
 
 This project is a proof of concept related to how you can integrate [PF4J](https://github.com/pf4j/pf4j) with Spring Framework.
 
+Requirements
+-------------------
+- Java 17 or later (the [Spring Framework 7](https://docs.spring.io/spring-framework/reference/) baseline)
+- Spring Framework 7.x
+- Jakarta EE 11 (`jakarta.annotation`); the legacy `javax.annotation` namespace is no longer supported
+
+If you are still on Spring Framework 6.x, use pf4j-spring 0.10.0.
+
 Components
 -------------------
 - **ExtensionsInjector** allows PF4J's extensions to be exposed as Spring beans.

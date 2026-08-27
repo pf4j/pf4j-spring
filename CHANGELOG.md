@@ -7,10 +7,20 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 #### Fixed
 
 #### Changed
+- Upgrade to Spring Framework 7.0.9 (Java 17 baseline, Jakarta EE 11)
+- Manage the Spring versions through `spring-framework-bom`
+- Compile with `-parameters`, required since Spring Framework 6.1
+- The library now depends on `slf4j-api` only, the SLF4J binding is up to the application
+- Build and verify on JDK 17, 21 and 25
 
 #### Added
+- Unit and integration tests for `SpringExtensionFactory`, `SingletonSpringExtensionFactory`
+  and `SpringPluginManager`
 
 #### Removed
+- The `jdk9-build` profile and its `javax.annotation-api` dependency, superseded by
+  `jakarta.annotation-api`
+- The unused `commons-lang` dependency of the `pf4j-spring` module
 
 ### [0.10.0] - 2025-05-24
 
