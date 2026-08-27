@@ -71,17 +71,11 @@
             <version>${jakarta.annotation.version}</version>
         </dependency>
 
-        <!-- Logs -->
+        <!-- Logs: only the API, the binding is chosen by the application -->
         <dependency>
             <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-log4j12</artifactId>
+            <artifactId>slf4j-api</artifactId>
             <version>${slf4j.version}</version>
-        </dependency>
-
-        <dependency>
-            <groupId>commons-lang</groupId>
-            <artifactId>commons-lang</artifactId>
-            <version>2.4</version>
         </dependency>
     </dependencies>
 
